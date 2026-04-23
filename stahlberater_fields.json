@@ -1,0 +1,947 @@
+[
+  {
+    "field": "Abschrecken_1",
+    "present_in_records": 70,
+    "non_empty_records": 58,
+    "sample_type": "str",
+    "sample_value": "\"Öl\""
+  },
+  {
+    "field": "Abschrecken_2",
+    "present_in_records": 70,
+    "non_empty_records": 18,
+    "sample_type": "str",
+    "sample_value": "\"Druckgas\""
+  },
+  {
+    "field": "Abschrecken_3",
+    "present_in_records": 70,
+    "non_empty_records": 47,
+    "sample_type": "str",
+    "sample_value": "\"Wasserbad (500-550¡C)\""
+  },
+  {
+    "field": "Abschrecken_4",
+    "present_in_records": 70,
+    "non_empty_records": 23,
+    "sample_type": "str",
+    "sample_value": "\"Luft\""
+  },
+  {
+    "field": "Aehnlichkeit",
+    "present_in_records": 70,
+    "non_empty_records": 38,
+    "sample_type": "str",
+    "sample_value": "\"~K340, ~CPOH, ~DC53\""
+  },
+  {
+    "field": "Al_max",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Al_min",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Arbeitshaerte",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "63"
+  },
+  {
+    "field": "Arbeitstemperatur_bis",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "500"
+  },
+  {
+    "field": "Arbeitstemperatur_von",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "20"
+  },
+  {
+    "field": "Basisdaten_Anwendung",
+    "present_in_records": 70,
+    "non_empty_records": 50,
+    "sample_type": "str",
+    "sample_value": "\"Schneidwerkzeuge, Stanzwerkzeuge, Feinschneidwerkzeuge, Gewindewalzbacken, Gewindewalzrollen, Kreisscherenmesser, Kaltpilgerdorne, Schließleisten, Kunststoffformen, Kaltfließpresswerkzeuge, Tiefziehwerkzeuge, Holzbearbeitungswerkzeuge, Kaltwalzen\""
+  },
+  {
+    "field": "C_max",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "1"
+  },
+  {
+    "field": "C_min",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "1"
+  },
+  {
+    "field": "Co_max",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Co_min",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Cr_max",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "8"
+  },
+  {
+    "field": "Cr_min",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "8"
+  },
+  {
+    "field": "Cu_max",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Cu_min",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Datenblatt",
+    "present_in_records": 70,
+    "non_empty_records": 69,
+    "sample_type": "str",
+    "sample_value": "\"https://files.abrams-industries.com/steel/de_de/1.2990mod.pdf\""
+  },
+  {
+    "field": "Eco_Praez_1000",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Eco_Praez_1000Link",
+    "present_in_records": 70,
+    "non_empty_records": 1,
+    "sample_type": "str",
+    "sample_value": "\"https://shop.premium-steel.eu/de_de/catalog/category/view/id/239\""
+  },
+  {
+    "field": "Eco_Praez_1000_ohne",
+    "present_in_records": 70,
+    "non_empty_records": 1,
+    "sample_type": "str",
+    "sample_value": "\"1000\""
+  },
+  {
+    "field": "Eco_Praez_1000_ohneLink",
+    "present_in_records": 70,
+    "non_empty_records": 1,
+    "sample_type": "str",
+    "sample_value": "\"https://shop.premium-steel.eu/de_de/catalog/category/view/id/426\\n\""
+  },
+  {
+    "field": "Eco_Praez_300",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Eco_Praez_300Link",
+    "present_in_records": 70,
+    "non_empty_records": 12,
+    "sample_type": "str",
+    "sample_value": "\"https://shop.premium-steel.eu/de_de/catalog/category/view/id/82\""
+  },
+  {
+    "field": "Eco_Praez_300_ohne",
+    "present_in_records": 70,
+    "non_empty_records": 12,
+    "sample_type": "str",
+    "sample_value": "\"300\""
+  },
+  {
+    "field": "Eco_Praez_300_ohneLink",
+    "present_in_records": 70,
+    "non_empty_records": 12,
+    "sample_type": "str",
+    "sample_value": "\"https://shop.premium-steel.eu/de_de/catalog/category/view/id/454\\n\""
+  },
+  {
+    "field": "Eco_Praez_500",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "500"
+  },
+  {
+    "field": "Eco_Praez_500Link",
+    "present_in_records": 70,
+    "non_empty_records": 46,
+    "sample_type": "str",
+    "sample_value": "\"https://shop.premium-steel.eu/de_de/catalog/category/view/id/74\""
+  },
+  {
+    "field": "Eco_Praez_500_ohne",
+    "present_in_records": 70,
+    "non_empty_records": 40,
+    "sample_type": "str",
+    "sample_value": "\"500\""
+  },
+  {
+    "field": "Eco_Praez_500_ohneLink",
+    "present_in_records": 70,
+    "non_empty_records": 40,
+    "sample_type": "str",
+    "sample_value": "\"https://shop.premium-steel.eu/de_de/catalog/category/view/id/456\\n\""
+  },
+  {
+    "field": "Eigenschaften1",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "str",
+    "sample_value": "\"1.2990 mod.: Multitalent unter den Stählen mit Schwerpunkt Kaltarbeit: hohe Zähigkeitseigenschaften und ausgezeichnete Druckfestigkeit, exzellente adhäsive Verschleißbeständigkeit, hoher abrasiver Verschleißwiderstand und sehr gute Anlassbeständigkeit. Er ist sekundärhärtend und maßänderungsarm, ausgezeichnet erodierbar, sehr gut nitrierbar. Arbeitshärte: 57-63 HRC.\""
+  },
+  {
+    "field": "Eigenschaften2",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "str",
+    "sample_value": "\"1.2990 mod.: Schnittwerkzeuge, Stanzwerkzeuge, Feinschneidwerkzeuge, Matrizen, Stempel, Gewindewalzwerkzeuge, Kaltpilgerdorne, Kunststoffformen, Kaltwalzen, Kaltfließpresswerkzeuge, Kaltumformwerkzeuge, Tiefziehwerkzeuge, Holzbearbeitungswerkzeuge, Prägewerkzeuge, Biegewerkzeuge, Maschinenmesser, Kreisscherenmesser, Maschinenbauteile.\""
+  },
+  {
+    "field": "Eigenschaften3",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "str",
+    "sample_value": "\"1.2990 mod., ~X100CrMoV8-2, BS 1.2990 mod., AISI/SAE 1.2990 mod., AFNOR 1.2990 mod., UNE 1.2990 mod., PN 1.2990 mod., Kaltarbeitsstahl, Kunststoffformenstahl, ledeburitisch, Schnittwerkzeuge, Stanzwerkzeuge, Feinschneidwerkzeuge, Matrizen, Stempel, Gewindewalzwerkzeuge, Kaltpilgerdorne, Kunststoffformen, Kaltwalzen, Kaltfließpresswerkzeuge, Kaltumformwerkzeuge, Tiefziehwerkzeuge, Holzbearbeitungswerkzeuge, Maschinenmesser, Prägewerkzeuge, Biegewerkzeuge, Kreisscherenmesser, Maschinenbauteile\""
+  },
+  {
+    "field": "Erodierblock_hart",
+    "present_in_records": 70,
+    "non_empty_records": 1,
+    "sample_type": "str",
+    "sample_value": "\"Erodierblöcke\""
+  },
+  {
+    "field": "Erodierblock_hartLink",
+    "present_in_records": 70,
+    "non_empty_records": 1,
+    "sample_type": "str",
+    "sample_value": "\"https://shop.premium-steel.eu/de_de/catalog/category/view/id/97\""
+  },
+  {
+    "field": "Erodierblock_weich",
+    "present_in_records": 70,
+    "non_empty_records": 1,
+    "sample_type": "str",
+    "sample_value": "\"Erodierblöcke\""
+  },
+  {
+    "field": "Erodierblock_weichLink",
+    "present_in_records": 70,
+    "non_empty_records": 1,
+    "sample_type": "str",
+    "sample_value": "\"https://shop.premium-steel.eu/de_de/catalog/category/view/id/96\""
+  },
+  {
+    "field": "Flach_1000_mit",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Flach_1000_mitLink",
+    "present_in_records": 70,
+    "non_empty_records": 21,
+    "sample_type": "str",
+    "sample_value": "\"https://shop.premium-steel.eu/de_de/catalog/category/view/id/181\""
+  },
+  {
+    "field": "Flach_1000_ohne",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Flach_1000_ohneLink",
+    "present_in_records": 70,
+    "non_empty_records": 14,
+    "sample_type": "str",
+    "sample_value": "\"https://shop.premium-steel.eu/de_de/catalog/category/view/id/180\""
+  },
+  {
+    "field": "Flach_200_mit",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Flach_200_mitLink",
+    "present_in_records": 70,
+    "non_empty_records": 1,
+    "sample_type": "str",
+    "sample_value": "\"https://shop.premium-steel.eu/de_de/catalog/category/view/id/234\""
+  },
+  {
+    "field": "Flach_300_mit",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Flach_300_mitLink",
+    "present_in_records": 70,
+    "non_empty_records": 1,
+    "sample_type": "str",
+    "sample_value": "\"https://shop.premium-steel.eu/de_de/catalog/category/view/id/235\""
+  },
+  {
+    "field": "Flach_400_mit",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Flach_400_mitLink",
+    "present_in_records": 70,
+    "non_empty_records": 1,
+    "sample_type": "str",
+    "sample_value": "\"https://shop.premium-steel.eu/de_de/catalog/category/view/id/236\""
+  },
+  {
+    "field": "Flach_500_mit",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Flach_500_mitLink",
+    "present_in_records": 70,
+    "non_empty_records": 14,
+    "sample_type": "str",
+    "sample_value": "\"https://shop.premium-steel.eu/de_de/catalog/category/view/id/76\""
+  },
+  {
+    "field": "Flach_500_ohne",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Flach_500_ohneLink",
+    "present_in_records": 70,
+    "non_empty_records": 13,
+    "sample_type": "str",
+    "sample_value": "\"https://shop.premium-steel.eu/de_de/catalog/category/view/id/75\""
+  },
+  {
+    "field": "Flach_600_mit",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Flach_600_mitLink",
+    "present_in_records": 70,
+    "non_empty_records": 1,
+    "sample_type": "str",
+    "sample_value": "\"https://shop.premium-steel.eu/de_de/catalog/category/view/id/237\""
+  },
+  {
+    "field": "Haerten_bis",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "1080"
+  },
+  {
+    "field": "Haerten_von",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "1030"
+  },
+  {
+    "field": "Hart_Praez_250",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Hart_Praez_250Link",
+    "present_in_records": 70,
+    "non_empty_records": 10,
+    "sample_type": "str",
+    "sample_value": "\"https://shop.premium-steel.eu/de_de/catalog/category/view/id/313/\""
+  },
+  {
+    "field": "Hart_Praez_500",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Hart_Praez_500Link",
+    "present_in_records": 70,
+    "non_empty_records": 10,
+    "sample_type": "str",
+    "sample_value": "\"https://shop.premium-steel.eu/de_de/catalog/category/view/id/314/\""
+  },
+  {
+    "field": "Info",
+    "present_in_records": 70,
+    "non_empty_records": 68,
+    "sample_type": "str",
+    "sample_value": "\"Kaltarbeitsstahl, 8% Cr, 1% C (-Mo, +V)\""
+  },
+  {
+    "field": "Kloetzchenbezeichnung_1_Zeile",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "str",
+    "sample_value": "\"1.2990 mod.\""
+  },
+  {
+    "field": "Kloetzchenbezeichnung_2_Zeile",
+    "present_in_records": 70,
+    "non_empty_records": 68,
+    "sample_type": "str",
+    "sample_value": "\"~X100CrMoV8-2\""
+  },
+  {
+    "field": "Kopierbasis_fuer_BW_Eigenschaften3",
+    "present_in_records": 70,
+    "non_empty_records": 52,
+    "sample_type": "str",
+    "sample_value": "\"PREMIUM 1.2990 mod., ~X100CrMoV8-2, Kaltarbeitsstahl, PREMIUM 1.2990 mod., ~X100CrMoV8-2, AISI 1.2990 mod., Kaltarbeitsstahl, Kunststoffformenstahl, Schneidwerkzeuge, Schnittwerkzeuge, Stanzwerkzeuge, Feinschneidwerkzeuge, Gewindewalzwerkzeuge, Gewindewalzbacken, Gewindewalzrollen, Kreisscherenmesser, Kaltpilgerdorne, Schließleisten, Kunststoffformen, Kaltfliesspresswerkzeuge, Tiefziehwerkzeuge, Holzbearbeitungswerkzeuge, Kaltwalzen, Matrizen, Stempel, Kaltumformwerkzeuge, Prägewerkzeuge, Biege"
+  },
+  {
+    "field": "Korrosionsbestaendigkeit",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "4"
+  },
+  {
+    "field": "Kurzname",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "str",
+    "sample_value": "\"~X100CrMoV8-2\""
+  },
+  {
+    "field": "Laender_Norm",
+    "present_in_records": 70,
+    "non_empty_records": 0,
+    "sample_type": null,
+    "sample_value": null
+  },
+  {
+    "field": "Lieferhaerte",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "250"
+  },
+  {
+    "field": "Magnetisierbarkeit",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "str",
+    "sample_value": "\"ja\""
+  },
+  {
+    "field": "MetaURL",
+    "present_in_records": 70,
+    "non_empty_records": 69,
+    "sample_type": "str",
+    "sample_value": "\"http://www.premium-stahl.de/1.2990mod\""
+  },
+  {
+    "field": "Mn_max",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Mn_min",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Mo_max",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "float",
+    "sample_value": "2.7"
+  },
+  {
+    "field": "Mo_min",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "float",
+    "sample_value": "1.8"
+  },
+  {
+    "field": "N_max",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "N_min",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "str",
+    "sample_value": "\"0\""
+  },
+  {
+    "field": "Ni_max",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Ni_min",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "P_Plate",
+    "present_in_records": 70,
+    "non_empty_records": 2,
+    "sample_type": "str",
+    "sample_value": "\"Diverse\""
+  },
+  {
+    "field": "P_PlateLink",
+    "present_in_records": 70,
+    "non_empty_records": 2,
+    "sample_type": "str",
+    "sample_value": "\"https://shop.premium-steel.eu/de_de/catalog/category/view/id/403\""
+  },
+  {
+    "field": "P_max",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "P_min",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Rund_ISOh11_1000",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Rund_ISOh11_1000Link",
+    "present_in_records": 70,
+    "non_empty_records": 1,
+    "sample_type": "str",
+    "sample_value": "\"https://shop.premium-steel.eu/de_de/catalog/category/view/id/78\""
+  },
+  {
+    "field": "Rund_ISOh8_1000",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Rund_ISOh8_1000Link",
+    "present_in_records": 70,
+    "non_empty_records": 8,
+    "sample_type": "str",
+    "sample_value": "\"https://shop.premium-steel.eu/de_de/catalog/category/view/id/241\""
+  },
+  {
+    "field": "Rund_ISOh9_1000",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Rund_ISOh9_1000Link",
+    "present_in_records": 70,
+    "non_empty_records": 18,
+    "sample_type": "str",
+    "sample_value": "\"https://shop.premium-steel.eu/de_de/catalog/category/view/id/106\""
+  },
+  {
+    "field": "Rund_ISOh9_500",
+    "present_in_records": 70,
+    "non_empty_records": 0,
+    "sample_type": null,
+    "sample_value": null
+  },
+  {
+    "field": "Rund_ISOh9_500Link",
+    "present_in_records": 70,
+    "non_empty_records": 0,
+    "sample_type": null,
+    "sample_value": null
+  },
+  {
+    "field": "Rund_blank_h9_1000",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Rund_blank_h9_1000Link",
+    "present_in_records": 70,
+    "non_empty_records": 1,
+    "sample_type": "str",
+    "sample_value": "\"https://shop.premium-steel.eu/de_de/catalog/category/view/id/154\""
+  },
+  {
+    "field": "Rund_geschaelt_1000",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "1000"
+  },
+  {
+    "field": "Rund_geschaelt_1000Link",
+    "present_in_records": 70,
+    "non_empty_records": 31,
+    "sample_type": "str",
+    "sample_value": "\"https://shop.premium-steel.eu/de_de/catalog/category/view/id/179\""
+  },
+  {
+    "field": "Rund_geschaelt_500",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "500"
+  },
+  {
+    "field": "Rund_geschaelt_500Link",
+    "present_in_records": 70,
+    "non_empty_records": 31,
+    "sample_type": "str",
+    "sample_value": "\"https://shop.premium-steel.eu/de_de/catalog/category/view/id/179\""
+  },
+  {
+    "field": "Rund_schwarz_1000",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Rund_schwarz_1000Link",
+    "present_in_records": 70,
+    "non_empty_records": 13,
+    "sample_type": "str",
+    "sample_value": "\"https://shop.premium-steel.eu/de_de/catalog/category/view/id/88\""
+  },
+  {
+    "field": "Rund_schwarz_500",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Rund_schwarz_500Link",
+    "present_in_records": 70,
+    "non_empty_records": 13,
+    "sample_type": "str",
+    "sample_value": "\"https://shop.premium-steel.eu/de_de/catalog/category/view/id/88\""
+  },
+  {
+    "field": "Rund_ueberdreht_1000",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Rund_ueberdreht_1000Link",
+    "present_in_records": 70,
+    "non_empty_records": 3,
+    "sample_type": "str",
+    "sample_value": "\"https://shop.premium-steel.eu/de_de/catalog/category/view/id/79\""
+  },
+  {
+    "field": "Rund_ueberdreht_500",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Rund_ueberdreht_500Link",
+    "present_in_records": 70,
+    "non_empty_records": 1,
+    "sample_type": "str",
+    "sample_value": "\"https://shop.premium-steel.eu/de_de/catalog/category/view/id/247\""
+  },
+  {
+    "field": "S_max",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "S_min",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Si_max",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Si_min",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Spannungsarm_Abkuehlen",
+    "present_in_records": 70,
+    "non_empty_records": 43,
+    "sample_type": "str",
+    "sample_value": "\"Ofen\""
+  },
+  {
+    "field": "Spannungsarmgluehen_bis",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "650"
+  },
+  {
+    "field": "Spannungsarmgluehen_von",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Substitut",
+    "present_in_records": 70,
+    "non_empty_records": 16,
+    "sample_type": "str",
+    "sample_value": "\"W 1.4112\""
+  },
+  {
+    "field": "Ti_max",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "Ti_min",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "V_max",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "float",
+    "sample_value": "0.5"
+  },
+  {
+    "field": "V_min",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "float",
+    "sample_value": "0.15"
+  },
+  {
+    "field": "Verschleissbestaendigkeit",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "1"
+  },
+  {
+    "field": "W_max",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "0"
+  },
+  {
+    "field": "W_min",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "str",
+    "sample_value": "\"0\""
+  },
+  {
+    "field": "Weichgluehen_Abkuehlen1",
+    "present_in_records": 70,
+    "non_empty_records": 64,
+    "sample_type": "str",
+    "sample_value": "\"Ofen\""
+  },
+  {
+    "field": "Weichgluehen_Abkuehlen2",
+    "present_in_records": 70,
+    "non_empty_records": 10,
+    "sample_type": "str",
+    "sample_value": "\"Wasser\""
+  },
+  {
+    "field": "Weichgluehen_bis",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "860"
+  },
+  {
+    "field": "Weichgluehen_von",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "830"
+  },
+  {
+    "field": "Werkstoff_ID",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "101"
+  },
+  {
+    "field": "Werkstoffnummer",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "str",
+    "sample_value": "\"PREMIUM 1.2990 mod.\""
+  },
+  {
+    "field": "Z1",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "str",
+    "sample_value": "\"PREMIUM 1.2990 mod.\""
+  },
+  {
+    "field": "Z2",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "str",
+    "sample_value": "\"~X100CrMoV8-2\""
+  },
+  {
+    "field": "Z3",
+    "present_in_records": 70,
+    "non_empty_records": 52,
+    "sample_type": "str",
+    "sample_value": "\"Kaltarbeitsstahl\""
+  },
+  {
+    "field": "Z4",
+    "present_in_records": 70,
+    "non_empty_records": 52,
+    "sample_type": "str",
+    "sample_value": "\"PREMIUM 1.2990 mod., ~X100CrMoV8-2, AISI 1.2990 mod., Kaltarbeitsstahl, Kunststoffformenstahl, Schneidwerkzeuge, Schnittwerkzeuge, Stanzwerkzeuge, Feinschneidwerkzeuge, Gewindewalzwerkzeuge, Gewindewalzbacken, Gewindewalzrollen, Kreisscherenmesser, Kaltpilgerdorne, Schließleisten, Kunststoffformen, Kaltfliesspresswerkzeuge, Tiefziehwerkzeuge, Holzbearbeitungswerkzeuge, Kaltwalzen, Matrizen, Stempel, Kaltumformwerkzeuge, Prägewerkzeuge, Biegewerkzeuge, Maschinenmesser, Maschinenbauteile, Münzprä"
+  },
+  {
+    "field": "Zaehigkeit",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "3"
+  },
+  {
+    "field": "Zersp_Stahlschluessel",
+    "present_in_records": 70,
+    "non_empty_records": 0,
+    "sample_type": null,
+    "sample_value": null
+  },
+  {
+    "field": "Zerspanbarkeit_APS",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "4"
+  },
+  {
+    "field": "Zugfestigkeit_Arbeitshaerte",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "2600"
+  },
+  {
+    "field": "Zugfestigkeit_Lieferhaerte",
+    "present_in_records": 70,
+    "non_empty_records": 70,
+    "sample_type": "int",
+    "sample_value": "850"
+  }
+]
